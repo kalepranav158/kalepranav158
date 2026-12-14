@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.webp"/>
-  <img src="./assets/hero.webp" width="100%" alt="Pranav Kale - AI Engineer, Backend Developer, Computer Engineering Student"/>
-</picture>
+<img src="./assets/hero-mind.svg" width="100%" alt="Pranav Kale - AI Engineer, Backend Developer, Computer Engineering Student"/>
 
 [![Email](https://img.shields.io/badge/Email-0d1628?style=for-the-badge&logo=gmail&logoColor=38e1ff)](mailto:kalepranav158@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1628?style=for-the-badge)](https://linkedin.com/in/pranav-kale-8a5564299)
