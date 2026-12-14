@@ -90,7 +90,7 @@ goal: "Build impactful AI products and become a top Software Engineer"
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=kalepranav158&show_icons=true&include_all_commits=true&count_private=true&bg_color=060b16&title_color=38e1ff&text_color=eaf6ff&icon_color=8b5cf6&hide_border=true" alt="GitHub stats"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=kalepranav158&show_icons=true&bg_color=060b16&title_color=38e1ff&text_color=eaf6ff&icon_color=8b5cf6&hide_border=true" alt="GitHub stats"/>
 <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalepranav158&layout=compact&bg_color=060b16&title_color=38e1ff&text_color=eaf6ff&icon_color=8b5cf6&hide_border=true" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=kalepranav158&background=060b16&ring=38e1ff&fire=ff4d4d&currStreakLabel=38e1ff&sideLabels=eaf6ff&currStreakNum=eaf6ff&sideNums=eaf6ff&dates=8aa0c0&hide_border=true" alt="GitHub streak"/>
