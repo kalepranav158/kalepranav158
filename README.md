@@ -23,29 +23,23 @@ currently_learning:
   - LLM Fine-Tuning
   - Advanced RAG Systems
   - Cloud Deployment & DevOps
-
 goal: "Build impactful AI products and become a top Software Engineer"
 ```
 
-<div align="center">
-
-
-</div>
-
 <br/>
 
-<img src="./assets/h-arsenal.svg" width="100%" alt="Tech Skills"/>
+<img src="./assets/h-arsenal.svg" width="100%" alt="Skills"/>
 
 <div align="center">
 
-**⌬ LANGUAGES**
+**LANGUAGES**
 
 ![Python](https://img.shields.io/badge/Python-13294b?style=for-the-badge&labelColor=0d1628&logo=python&logoColor=38e1ff)
 ![Java](https://img.shields.io/badge/Java-13294b?style=for-the-badge&labelColor=0d1628&logo=openjdk&logoColor=38e1ff)
 ![C++](https://img.shields.io/badge/C%2B%2B-13294b?style=for-the-badge&labelColor=0d1628&logo=cplusplus&logoColor=38e1ff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-13294b?style=for-the-badge&labelColor=0d1628&logo=javascript&logoColor=38e1ff)
 
-**⌬ AI / MACHINE LEARNING**
+**AI / MACHINE LEARNING**
 
 ![LangChain](https://img.shields.io/badge/LangChain-13294b?style=for-the-badge&labelColor=0d1628&logo=langchain&logoColor=38e1ff)
 ![LangGraph](https://img.shields.io/badge/LangGraph-13294b?style=for-the-badge&labelColor=0d1628&logo=langgraph&logoColor=38e1ff)
@@ -53,7 +47,7 @@ goal: "Build impactful AI products and become a top Software Engineer"
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-13294b?style=for-the-badge&labelColor=0d1628&logo=scikitlearn&logoColor=38e1ff)
 ![Pandas](https://img.shields.io/badge/Pandas-13294b?style=for-the-badge&labelColor=0d1628&logo=pandas&logoColor=38e1ff)
 
-**⌬ BACKEND & DATABASES**
+**BACKEND & DATABASES**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-13294b?style=for-the-badge&labelColor=0d1628&logo=fastapi&logoColor=38e1ff)
 ![Django](https://img.shields.io/badge/Django-13294b?style=for-the-badge&labelColor=0d1628&logo=django&logoColor=38e1ff)
@@ -61,7 +55,7 @@ goal: "Build impactful AI products and become a top Software Engineer"
 ![MongoDB](https://img.shields.io/badge/MongoDB-13294b?style=for-the-badge&labelColor=0d1628&logo=mongodb&logoColor=38e1ff)
 ![MySQL](https://img.shields.io/badge/MySQL-13294b?style=for-the-badge&labelColor=0d1628&logo=mysql&logoColor=38e1ff)
 
-**⌬ TOOLS & PLATFORMS**
+**TOOLS & PLATFORMS**
 
 ![Git](https://img.shields.io/badge/Git-13294b?style=for-the-badge&labelColor=0d1628&logo=git&logoColor=38e1ff)
 ![GitHub](https://img.shields.io/badge/GitHub-13294b?style=for-the-badge&labelColor=0d1628&logo=github&logoColor=38e1ff)
