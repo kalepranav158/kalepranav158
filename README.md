@@ -7,7 +7,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-0d1628?style=for-the-badge&logo=github&logoColor=38e1ff)](https://github.com/kalepranav158)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0d1628?style=for-the-badge&logo=leetcode&logoColor=38e1ff)](https://leetcode.com/u/kalepranav158)
 
-![Profile Views](https://komarev.com/ghpvc/?username=kalepranav158&color=38e1ff&style=for-the-badge&label=SCANS+DETECTED)
 
 </div>
 
@@ -24,10 +23,7 @@ currently_learning:
   - LLM Fine-Tuning
   - Advanced RAG Systems
   - Cloud Deployment & DevOps
-hobbies:
-  - 🎵 Hindustani Classical Flute Player
-  - 🏋️ Fitness Enthusiast
-  - 🧳 Solo Traveler
+
 goal: "Build impactful AI products and become a top Software Engineer"
 ```
 
@@ -105,7 +101,8 @@ goal: "Build impactful AI products and become a top Software Engineer"
 
 <div align="center">
 
-🏅 **Secretary**, ACM Student Chapter &nbsp;&nbsp;|&nbsp;&nbsp; 🏅 **300+ Problems Solved** on LeetCode
+
+🏅 **Secretary 2025-2026**, ACM Student Chapter &nbsp;&nbsp;|&nbsp;&nbsp; 🏅 **450+ Problems Solved** on LeetCode
 
 </div>
 
@@ -113,7 +110,7 @@ goal: "Build impactful AI products and become a top Software Engineer"
 
 <img src="./assets/h-training.svg" width="100%" alt="Current Learning Journey"/>
 
-<img src="./assets/training.svg" width="100%" alt="AI Engineering 85%, Backend Development 80%, Competitive Coding 75%, System Design 65%, Cloud and DevOps 55%"/>
+<img src="./assets/training.svg" width="100%" alt="AI Engineering 90%, Backend Development 80%, Competitive Coding 75%, System Design 65%, Cloud and DevOps 55%"/>
 
 <br/>
 
