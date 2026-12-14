@@ -29,13 +29,12 @@ goal: "Build impactful AI products and become a top Software Engineer"
 
 <div align="center">
 
-🎵 Flute &nbsp;|&nbsp; 🏋️ Fitness &nbsp;|&nbsp; 🧳 Solo Travel
 
 </div>
 
 <br/>
 
-<img src="./assets/h-arsenal.svg" width="100%" alt="Tech Arsenal"/>
+<img src="./assets/h-arsenal.svg" width="100%" alt="Tech Skills"/>
 
 <div align="center">
 
